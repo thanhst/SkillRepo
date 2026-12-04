@@ -1,0 +1,3 @@
+interface:
+  display_name: "Hiệu chuẩn prompt tiếp nối"
+  short_description: "Chốt thay đổi trong yêu cầu đang làm dở"

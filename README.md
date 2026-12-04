@@ -1,6 +1,6 @@
 # SkillRepo
 
-Bộ Agent Skills dùng với Codex khi thiết kế kiến trúc hệ thống, làm web, app, game và phát triển Java, C++ hoặc Python.
+Bộ Agent Skills dùng với Codex để hiệu chuẩn prompt, thiết kế kiến trúc hệ thống, làm web, app, game và phát triển Java, C++ hoặc Python.
 
 ## Cơ bản
 
@@ -9,6 +9,14 @@ Bộ Agent Skills dùng với Codex khi thiết kế kiến trúc hệ thống, 
 | [api-and-interface-design](skills/api-and-interface-design/SKILL.md) | Thiết kế API và rà tính tương thích của interface. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/api-and-interface-design/SKILL.md) | [MIT](skills/api-and-interface-design/LICENSE.txt) |
 | [code-review-and-quality](skills/code-review-and-quality/SKILL.md) | Review diff, lỗi logic và nguy cơ hồi quy. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/SKILL.md) | [MIT](skills/code-review-and-quality/LICENSE.txt) |
 | [debugging-and-error-recovery](skills/debugging-and-error-recovery/SKILL.md) | Lần nguyên nhân lỗi build, runtime và kết quả sai. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery/SKILL.md) | [MIT](skills/debugging-and-error-recovery/LICENSE.txt) |
+
+## Hiệu chuẩn prompt
+
+| Skill | Khi dùng |
+| --- | --- |
+| [calibrate-task-prompt](skills/calibrate-task-prompt/SKILL.md) | Làm rõ mục tiêu, phạm vi và đầu ra của yêu cầu kỹ thuật. |
+| [calibrate-followup-prompt](skills/calibrate-followup-prompt/SKILL.md) | Chốt yêu cầu tiếp nối và mang theo các quyết định còn áp dụng. |
+| [calibrate-verification-prompt](skills/calibrate-verification-prompt/SKILL.md) | Đặt tiêu chí đạt, trường hợp đối chứng và bằng chứng cần thu. |
 
 ## Kiến trúc
 
