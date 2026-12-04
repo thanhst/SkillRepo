@@ -1,6 +1,6 @@
 # SkillRepo
 
-Bộ Agent Skills dùng với Codex để hiệu chuẩn prompt, thiết kế kiến trúc hệ thống, làm web, app, game và phát triển Java, C++ hoặc Python.
+Bộ Agent Skills dùng với Codex để hiệu chuẩn prompt, phát triển phần mềm, thiết kế hệ thống, làm việc với cơ sở dữ liệu và tích hợp AI.
 
 ## Cơ bản
 
@@ -64,7 +64,7 @@ Bộ Agent Skills dùng với Codex để hiệu chuẩn prompt, thiết kế ki
 | [web-3d-asset-pipeline](packs/game-studio/skills/web-3d-asset-pipeline/SKILL.md) | Chuẩn bị và tối ưu asset 3D cho web. | [openai/plugins](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/web-3d-asset-pipeline/SKILL.md) | [MIT](packs/game-studio/UPSTREAM-PLUGIN.json) |
 | [web-game-foundations](packs/game-studio/skills/web-game-foundations/SKILL.md) | Thiết kế gameplay loop, trạng thái và kiến trúc runtime. | [openai/plugins](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/web-game-foundations/SKILL.md) | [MIT](packs/game-studio/UPSTREAM-PLUGIN.json) |
 
-Các link nguồn trỏ đến đúng commit được lưu trong repo. File hướng dẫn và tài liệu tham chiếu giữ nguyên nội dung từ upstream.
+Các link nguồn trỏ đến đúng commit được lưu trong repo. Các bản sao từ upstream giữ nguyên nội dung trừ những chỗ được ghi rõ.
 
 Skill Unreal đến từ *The Game Development Constitution* của Sontlux Sukhavachana. Nội dung được giữ nguyên theo [CC BY 4.0](skills/unreal-blueprint-architecture/LICENSE.txt).
 
@@ -103,8 +103,63 @@ Skill Unreal đến từ *The Game Development Constitution* của Sontlux Sukha
 
 Skill Modern C++ do Trail of Bits phát hành theo [CC BY-SA 4.0](skills/modern-cpp/LICENSE.txt). Nội dung được giữ nguyên theo commit nguồn.
 
+## Hệ thống phân tán
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [cqrs-implementation](skills/cqrs-implementation/SKILL.md) | Tách luồng đọc và ghi, thiết kế projection và kiểm soát độ trễ đồng bộ dữ liệu. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/cqrs-implementation/SKILL.md) | [MIT](skills/cqrs-implementation/LICENSE.txt) |
+| [distributed-tracing](skills/distributed-tracing/SKILL.md) | Theo dõi luồng request qua nhiều service bằng OpenTelemetry và trace context. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md) | [MIT](skills/distributed-tracing/LICENSE.txt) |
+| [microservices-patterns](skills/microservices-patterns/SKILL.md) | Thiết kế ranh giới service, giao tiếp đồng bộ hoặc bất đồng bộ và cơ chế chịu lỗi. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/microservices-patterns/SKILL.md) | [MIT](skills/microservices-patterns/LICENSE.txt) |
+| [saga-orchestration](skills/saga-orchestration/SKILL.md) | Điều phối giao dịch qua nhiều service và xử lý bù khi một bước thất bại. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/saga-orchestration/SKILL.md) | [MIT](skills/saga-orchestration/LICENSE.txt) |
+
+## Phát hành và phân phối phần mềm
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [ci-cd-and-automation](skills/ci-cd-and-automation/SKILL.md) | Thiết kế pipeline CI/CD, quality gate, môi trường staging và triển khai. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation/SKILL.md) | [MIT](skills/ci-cd-and-automation/LICENSE.txt) |
+| [python-packaging](skills/python-packaging/SKILL.md) | Đóng gói Python bằng `pyproject.toml`, wheel và sdist. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-packaging/SKILL.md) | [MIT](skills/python-packaging/LICENSE.txt) |
+| [shipping-and-launch](skills/shipping-and-launch/SKILL.md) | Chuẩn bị rollout, feature flag, xác minh sau phát hành và phương án rollback. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/SKILL.md) | [MIT](skills/shipping-and-launch/LICENSE.txt) |
+| [windows-app-distribution](skills/windows-app-distribution/SKILL.md) | Chuẩn bị gói phát hành Windows cho app C++ hoặc .NET, kiểm tra dependency, chữ ký và quá trình nâng cấp. | SkillRepo | Nội bộ |
+
+## SQL
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [database-migration](skills/database-migration/SKILL.md) | Lên kế hoạch thay đổi schema, backfill và giảm downtime khi migration. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/framework-migration/skills/database-migration/SKILL.md) | [MIT](skills/database-migration/LICENSE.txt) |
+| [sql-code-review](skills/sql-code-review/SKILL.md) | Review truy vấn, schema, transaction và an toàn dữ liệu trong SQL. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/sql-code-review/SKILL.md) | [MIT](skills/sql-code-review/LICENSE.txt) |
+| [sql-optimization-patterns](skills/sql-optimization-patterns/SKILL.md) | Đọc execution plan, chọn index và tối ưu query theo workload. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md) | [MIT](skills/sql-optimization-patterns/LICENSE.txt) |
+| [sql-server-query-tuning](skills/sql-server-query-tuning/SKILL.md) | Tìm nguyên nhân truy vấn T-SQL chậm bằng execution plan, Query Store và số liệu I/O. | SkillRepo | Nội bộ |
+| [supabase-postgres-best-practices](skills/supabase-postgres-best-practices/SKILL.md) | Áp dụng thực hành PostgreSQL cho schema, truy vấn, index, RLS và kết nối. | [supabase/agent-skills](https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md) | [MIT](skills/supabase-postgres-best-practices/LICENSE.txt) |
+
+## NoSQL
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [amazon-dynamodb](skills/amazon-dynamodb/SKILL.md) | Dùng access pattern để quyết định partition key, sort key, index và capacity. | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws/blob/c9610d099cdd78ba95e00431e48ef21acc1c9f80/skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md) | [Apache-2.0](skills/amazon-dynamodb/LICENSE.txt) |
+| [cosmosdb-datamodeling](skills/cosmosdb-datamodeling/SKILL.md) | Chọn partition key và mô hình truy cập dữ liệu cho Azure Cosmos DB. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/cosmosdb-datamodeling/SKILL.md) | [MIT](skills/cosmosdb-datamodeling/LICENSE.txt) |
+| [mongodb-query-optimizer](skills/mongodb-query-optimizer/SKILL.md) | Đọc `explain()` và tối ưu index, truy vấn, aggregation của MongoDB. | [mongodb/agent-skills](https://github.com/mongodb/agent-skills/blob/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-query-optimizer/SKILL.md) | [Apache-2.0](skills/mongodb-query-optimizer/LICENSE.txt) |
+| [mongodb-schema-design](skills/mongodb-schema-design/SKILL.md) | Chọn kiểu document, cân nhắc nhúng hay tham chiếu theo query thực tế. | [mongodb/agent-skills](https://github.com/mongodb/agent-skills/blob/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-schema-design/SKILL.md) | [Apache-2.0](skills/mongodb-schema-design/LICENSE.txt) |
+| [redis-clustering](skills/redis-clustering/SKILL.md) | Thiết kế cluster, hash slot, khả năng sẵn sàng và hành vi khi failover. | [redis/agent-skills](https://github.com/redis/agent-skills/blob/74708dab4b3f81a9845803c3f642a4f7d443af69/skills/redis-clustering/SKILL.md) | [MIT](skills/redis-clustering/LICENSE.txt) |
+| [redis-core](skills/redis-core/SKILL.md) | Chọn cấu trúc dữ liệu Redis, thiết kế key, TTL và cache. | [redis/agent-skills](https://github.com/redis/agent-skills/blob/74708dab4b3f81a9845803c3f642a4f7d443af69/skills/redis-core/SKILL.md) | [MIT](skills/redis-core/LICENSE.txt) |
+
+Các liên kết tương đối trong một số tài liệu tham chiếu của `mongodb-schema-design` đã được sửa để mở đúng file trong repo.
+
+## AI
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [ai-prompt-engineering-safety-review](skills/ai-prompt-engineering-safety-review/SKILL.md) | Rà quyền công cụ, bảo vệ dữ liệu và phòng vệ trước prompt injection trong luồng AI. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/ai-prompt-engineering-safety-review/SKILL.md) | [MIT](skills/ai-prompt-engineering-safety-review/LICENSE.txt) |
+| [embedding-strategies](skills/embedding-strategies/SKILL.md) | Chọn embedding và cách chia tài liệu, đánh giá chất lượng tìm kiếm vector. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/embedding-strategies/SKILL.md) | [MIT](skills/embedding-strategies/LICENSE.txt) |
+| [llm-evaluation](skills/llm-evaluation/SKILL.md) | Đo chất lượng đầu ra, độ bám dữ liệu và hồi quy khi đổi prompt hoặc model. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md) | [MIT](skills/llm-evaluation/LICENSE.txt) |
+| [ml-model-lifecycle](skills/ml-model-lifecycle/SKILL.md) | Thiết kế pipeline huấn luyện, đánh giá, phát hành và theo dõi model với dữ liệu có phiên bản. | SkillRepo | Nội bộ |
+| [onnx-runtime-deployment](skills/onnx-runtime-deployment/SKILL.md) | Tích hợp model ONNX vào app C++ hoặc Python, đối chiếu kết quả và đo hiệu năng CPU/GPU. | SkillRepo | Nội bộ |
+| [prompt-engineering-patterns](skills/prompt-engineering-patterns/SKILL.md) | Thiết kế prompt, ví dụ đầu vào và định dạng đầu ra cho ứng dụng LLM. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md) | [MIT](skills/prompt-engineering-patterns/LICENSE.txt) |
+| [rag-implementation](skills/rag-implementation/SKILL.md) | Nạp tài liệu, truy hồi ngữ cảnh và tạo câu trả lời có căn cứ. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/rag-implementation/SKILL.md) | [MIT](skills/rag-implementation/LICENSE.txt) |
+
 ## Dùng trong Codex
 
 Đặt toàn bộ thư mục của một skill vào `~/.agents/skills/` để dùng trên máy, hoặc vào `.agents/skills/` của dự án để dùng riêng. Với Game Studio, giữ nguyên cả thư mục `packs/game-studio` khi liên kết vào thư mục skill để các tài liệu dùng chung vẫn có đường dẫn hợp lệ. Manifest gốc được lưu dưới tên `UPSTREAM-PLUGIN.json` để Codex nhận các thư mục này như skill local.
 
 Ví dụ, gửi `Dùng $architecture-blueprint-generator để vẽ sơ đồ kiến trúc và luồng dữ liệu của repo này` hoặc `Dùng $phaser-2d-game để tạo prototype game riêng`.
+
+Ví dụ cho các nhóm mới: `Dùng $saga-orchestration để kiểm tra retry và bù giao dịch`, `Dùng $sql-server-query-tuning để đọc execution plan` hoặc `Dùng $onnx-runtime-deployment để so kết quả giữa C++ và Python`.
