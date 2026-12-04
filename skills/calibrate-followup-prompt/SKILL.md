@@ -15,8 +15,8 @@ Biến một phản hồi ngắn thành yêu cầu tiếp nối đủ rõ cho ng
 
 ## Nối tiếp đúng trạng thái
 
-- Khi việc phụ thuộc vào Git, chỉ đưa repo, nhánh hay commit đã xác định. Nếu trạng thái có thể đã đổi, nhờ người thực hiện kiểm tra repo app, submodule và thay đổi đang có trước khi thao tác. Với X-PIA, tạo nhánh mới mặc định từ `dev` của từng repo nếu người dùng chưa chỉ định base. Để người dùng tự build theo mặc định.
-- Giữ ranh giới hành động đã giao. Nếu người dùng muốn dừng ở bản để review, ghi đúng điểm dừng. Quyền commit, push, đổi nhánh hoặc thao tác môi trường được lấy từ yêu cầu thực tế.
+- Khi việc phụ thuộc vào Git, chỉ đưa repo, nhánh hay commit đã xác định. Nếu trạng thái có thể đã đổi, nhờ người thực hiện kiểm tra repo app, submodule và thay đổi đang có trước khi thao tác. Với X-PIA, tạo nhánh mới mặc định từ `dev` của từng repo nếu người dùng chưa chỉ định base.
+- Giữ ranh giới hành động đã giao. Nếu người dùng muốn dừng ở bản để review, ghi đúng điểm dừng. Giữ quyền build và xác minh đang áp dụng. Build Release cần người dùng cho phép rõ ràng trước khi thực hiện. Quyền commit, push, đổi nhánh hoặc thao tác môi trường được lấy từ yêu cầu thực tế.
 - Trả một prompt dùng ngay. Khi cần mang sang chat khác, thêm mốc hiện tại, thay đổi mới và đầu ra cần bàn giao đủ để người nhận tiếp tục. Với lượt chỉ yêu cầu soạn prompt, dừng ở bản soạn.
 
 ## Ví dụ

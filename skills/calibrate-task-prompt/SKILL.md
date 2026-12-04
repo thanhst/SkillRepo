@@ -16,7 +16,7 @@ Viết một prompt có thể gửi ngay. Giữ cách hỏi ngắn và cụ th�
 ## Hoàn thiện đầu bài
 
 - Giữ các yêu cầu đã chốt và chỉ thêm giả định khi có căn cứ. Hỏi một câu ngắn nếu câu trả lời sẽ đổi loại công việc, đối tượng cần xử lý hoặc tiêu chí quan trọng. Với chi tiết phụ, dùng mặc định hợp lý hoặc ghi một chỗ cần điền khi người nhận khó tự suy ra.
-- Với repo của người dùng, mặc định để người dùng tự build. Với X-PIA, nếu yêu cầu có tạo nhánh mới, dùng `dev` làm base mặc định và yêu cầu xác nhận base riêng của repo app và submodule. Áp dụng base được chỉ định trong yêu cầu nếu có.
+- Khi build có liên quan, ghi quyền hiện tại. Build Debug và build phục vụ test được phép trong phạm vi đã giao. Build Release cần người dùng cho phép rõ ràng trước khi thực hiện. Với X-PIA, nếu yêu cầu có tạo nhánh mới, dùng `dev` làm base mặc định và yêu cầu xác nhận base riêng của repo app và submodule. Áp dụng base được chỉ định trong yêu cầu nếu có.
 - Trả prompt hoàn chỉnh trước. Nếu người dùng muốn góp ý, nêu ngắn điểm nào trong prompt ban đầu dễ dẫn đến một kết quả khác. Với lượt chỉ yêu cầu soạn prompt, dừng ở bản soạn.
 
 ## Ví dụ

@@ -15,9 +15,9 @@ Chuyển “đã ổn chưa?” thành một yêu cầu có thể kiểm tra. Ch
 
 ## Điểm dừng và bàn giao
 
-- Đặt rõ chế độ người dùng muốn như viết kịch bản test, review tĩnh hay kiểm tra trên bản có sẵn. Khi chủ repo tự build, giao cho Codex phần được phép kiểm tra và đưa các bước runtime còn lại cho chủ repo, kèm kết quả mong đợi. Chỉ đưa build hay thao tác môi trường vào prompt khi người dùng đã giao.
+- Đặt rõ chế độ người dùng muốn như viết kịch bản test, review tĩnh hoặc chạy kiểm tra. Khi được giao chạy kiểm tra, có thể dùng build Debug, build phục vụ test và các test liên quan trong phạm vi công việc. Build Release cần người dùng cho phép rõ ràng trước khi thực hiện. Nếu người dùng giữ lại một bước xác minh, bàn giao kịch bản và kết quả mong đợi cho bước đó.
 - Yêu cầu kết quả cho từng trường hợp, phiên bản thực sự được kiểm tra và bằng chứng đi kèm nếu có. Với mục còn thiếu dữ liệu hoặc môi trường, ghi trạng thái chưa xác minh và cách kiểm tra tiếp. Với lượt chỉ yêu cầu soạn prompt, dừng ở bản soạn.
 
 ## Ví dụ
 
-> Soạn kịch bản kiểm tra lỗi app đích mở fullscreen. Trên cùng thiết bị và cấu hình, thử app bị ảnh hưởng và một app vẫn mở nổi, dùng bản có lỗi và bản từng mở nổi được. Ghi chế độ mở, phiên bản, kết quả mong đợi và kết quả quan sát cho mỗi lần thử. Nêu phần xác nhận được từ code và phần cần chạy trên máy thật. Tôi tự build.
+> Soạn kịch bản kiểm tra lỗi app đích mở fullscreen. Trên cùng thiết bị và cấu hình, thử app bị ảnh hưởng và một app vẫn mở nổi, dùng bản có lỗi và bản từng mở nổi được. Ghi chế độ mở, phiên bản, kết quả mong đợi và kết quả quan sát cho mỗi lần thử. Nêu phần xác nhận được từ code và phần cần chạy trên máy thật.
