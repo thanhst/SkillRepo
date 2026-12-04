@@ -1,6 +1,6 @@
 # SkillRepo
 
-Bộ Agent Skills dùng với Codex khi thiết kế kiến trúc hệ thống, làm web, app và game.
+Bộ Agent Skills dùng với Codex khi thiết kế kiến trúc hệ thống, làm web, app, game và phát triển Java, C++ hoặc Python.
 
 ## Cơ bản
 
@@ -59,6 +59,41 @@ Bộ Agent Skills dùng với Codex khi thiết kế kiến trúc hệ thống, 
 Các link nguồn trỏ đến đúng commit được lưu trong repo. File hướng dẫn và tài liệu tham chiếu giữ nguyên nội dung từ upstream.
 
 Skill Unreal đến từ *The Game Development Constitution* của Sontlux Sukhavachana. Nội dung được giữ nguyên theo [CC BY 4.0](skills/unreal-blueprint-architecture/LICENSE.txt).
+
+## Java
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [create-spring-boot-java-project](skills/create-spring-boot-java-project/SKILL.md) | Khởi tạo dự án Spring Boot theo phiên bản JDK và build tool của dự án. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/create-spring-boot-java-project/SKILL.md) | [MIT](skills/create-spring-boot-java-project/LICENSE.txt) |
+| [java-development](skills/java-development/SKILL.md) | Phát triển và refactor Java theo cấu hình JDK, Maven hoặc Gradle của dự án. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/java-development/SKILL.md) | [MIT](skills/java-development/LICENSE.txt) |
+| [java-junit](skills/java-junit/SKILL.md) | Viết unit test Java bằng JUnit. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/java-junit/SKILL.md) | [MIT](skills/java-junit/LICENSE.txt) |
+| [java-springboot](skills/java-springboot/SKILL.md) | Thiết kế và triển khai backend, REST API và cấu hình Spring Boot. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/java-springboot/SKILL.md) | [MIT](skills/java-springboot/LICENSE.txt) |
+| [spring-boot-4-migration](skills/spring-boot-4-migration/SKILL.md) | Rà thay đổi khi nâng dự án từ Spring Boot 3 lên 4. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/spring-boot-4-migration/SKILL.md) | [MIT](skills/spring-boot-4-migration/LICENSE.txt) |
+| [spring-boot-testing](skills/spring-boot-testing/SKILL.md) | Kiểm thử Spring Boot, REST API và database với Testcontainers. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/spring-boot-testing/SKILL.md) | [MIT](skills/spring-boot-testing/LICENSE.txt) |
+
+## C++
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [cpp-pro](skills/cpp-pro/SKILL.md) | Phát triển C++, quản lý bộ nhớ và đa luồng, làm việc với CMake và MSVC. | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills/blob/f5612b3eec5d206d442e7ea38a3989e5407c5487/plugin/skills/cpp-pro/SKILL.md) | [MIT](skills/cpp-pro/LICENSE.txt) |
+| [modern-cpp](skills/modern-cpp/SKILL.md) | Áp dụng RAII, ownership, API an toàn và compiler hardening theo chuẩn C++ của dự án. | [trailofbits/skills](https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/modern-cpp/skills/modern-cpp/SKILL.md) | [CC BY-SA 4.0](skills/modern-cpp/LICENSE.txt) |
+
+## Python
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [fastapi](skills/fastapi/SKILL.md) | Xây backend FastAPI với dependency injection, Pydantic và xử lý response. | [fastapi/fastapi](https://github.com/fastapi/fastapi/blob/8e36534d99c08c75ee1cbaa76c2e902235bfe402/fastapi/.agents/skills/fastapi/SKILL.md) | [MIT](skills/fastapi/LICENSE.txt) |
+| [python-code-style](skills/python-code-style/SKILL.md) | Viết và refactor Python với naming, type hint, lint và format. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-code-style/SKILL.md) | [MIT](skills/python-code-style/LICENSE.txt) |
+| [python-testing-patterns](skills/python-testing-patterns/SKILL.md) | Viết unit test và integration test với pytest, fixture và mocking. | [wshobson/agents](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-testing-patterns/SKILL.md) | [MIT](skills/python-testing-patterns/LICENSE.txt) |
+
+## Bảo mật
+
+| Skill | Khi dùng | Nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| [security-and-hardening](skills/security-and-hardening/SKILL.md) | Threat modeling, validation, secrets và rà dependency từ góc độ phòng thủ. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md) | [MIT](skills/security-and-hardening/LICENSE.txt) |
+| [spring-security](skills/spring-security/SKILL.md) | Cấu hình xác thực, phân quyền và bảo vệ ứng dụng Spring. | [github/awesome-copilot](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/spring-security/SKILL.md) | [MIT](skills/spring-security/LICENSE.txt) |
+
+Skill Modern C++ do Trail of Bits phát hành theo [CC BY-SA 4.0](skills/modern-cpp/LICENSE.txt). Nội dung được giữ nguyên theo commit nguồn.
 
 ## Dùng trong Codex
 
