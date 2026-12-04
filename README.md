@@ -163,3 +163,7 @@ Các liên kết tương đối trong một số tài liệu tham chiếu của 
 Ví dụ, gửi `Dùng $architecture-blueprint-generator để vẽ sơ đồ kiến trúc và luồng dữ liệu của repo này` hoặc `Dùng $phaser-2d-game để tạo prototype game riêng`.
 
 Ví dụ cho các nhóm mới: `Dùng $saga-orchestration để kiểm tra retry và bù giao dịch`, `Dùng $sql-server-query-tuning để đọc execution plan` hoặc `Dùng $onnx-runtime-deployment để so kết quả giữa C++ và Python`.
+
+### Quy tắc cá nhân trên máy mới
+
+Chép [bản AGENTS.md cá nhân](codex/AGENTS.md) vào `~/.codex/AGENTS.md` trên máy mới. Nếu anh đặt `CODEX_HOME` riêng, dùng `AGENTS.md` trong thư mục đó. Nếu máy đã có quy tắc cá nhân, gộp các mục cần dùng vào file hiện có. Sau đó mở một chat Codex mới để nạp hướng dẫn.
